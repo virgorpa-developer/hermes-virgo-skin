@@ -1,0 +1,83 @@
+name: virgo
+description: Virgo — vim-ember palette (near-black, warm gray, burnt orange)
+
+colors:
+  background: "#000000"
+  banner_border: "#A8421C"
+  banner_title: "#c1a45f"
+  banner_accent: "#B85A2E"
+  banner_dim: "#797775"
+  banner_text: "#b9b7b3"
+  ui_accent: "#B85A2E"
+  ui_label: "#c1a45f"
+  ui_ok: "#7ead79"
+  ui_error: "#d77f7c"
+  ui_warn: "#c1a45f"
+  prompt: "#b9b7b3"
+  input_rule: "#8A3A1A"
+  response_border: "#B85A2E"
+  status_bar_bg: "#0a0a0a"
+  status_bar_text: "#b9b7b3"
+  status_bar_strong: "#c1a45f"
+  status_bar_dim: "#797775"
+  status_bar_good: "#7ead79"
+  status_bar_warn: "#c1a45f"
+  status_bar_bad: "#d77f7c"
+  status_bar_critical: "#d77f7c"
+  session_label: "#c1a45f"
+  session_border: "#A8421C"
+  completion_menu_bg: "#0a0a0a"
+  completion_menu_current_bg: "#242424"
+  completion_menu_meta_bg: "#141414"
+  completion_menu_meta_current_bg: "#2b2622"
+  selection_bg: "#2b2622"
+  shell_dollar: "#c1a45f"
+  voice_status_bg: "#000000"
+
+spinner:
+  waiting_faces: ["(◉)", "(◌)", "(◬)", "(⬤)", "(::)"]
+  thinking_faces: ["(◉)", "(◬)", "(◌)", "(○)", "(●)"]
+  thinking_verbs:
+    - charting the sky
+    - tracing the maiden
+    - weighing the stars
+    - following the arc
+    - reading the signs
+    - holding the center
+    - walking the spiral
+    - enduring the turn
+  wings:
+    - ["⟪◉", "◉⟫"]
+    - ["⟪◬", "◬⟫"]
+    - ["⟪◌", "◌⟫"]
+    - ["⟪⬤", "⬤⟫"]
+
+branding:
+  agent_name: "Virgo Agent"
+  welcome: "Welcome to Virgo Agent! Type your message or /help for commands."
+  goodbye: "Goodbye! ♍"
+  response_label: " ♍ Virgo "
+  prompt_symbol: "♍"
+  help_header: "(♍) Available Commands"
+
+tool_prefix: "│"
+
+banner_logo: |
+  [bold #B85A2E]██      ██  ██████████  ████████      ██████      ██████[/]
+  [#c1a45f]██      ██      ██      ██    ██    ██          ██      ██[/]
+  [#b9b7b3]██      ██      ██      ██    ██    ██          ██      ██[/]
+  [#918f8c]██      ██      ██      ████████    ██  ████    ██      ██[/]
+  [#797775]  ██  ██        ██      ██  ██      ██    ██    ██      ██[/]
+  [#5c5a58]    ██          ██      ██    ██    ██    ██    ██      ██[/]
+  [#4a4846]    ██      ██████████  ██    ██      ██████      ██████[/]
+
+banner_hero: |
+  [#B85A2E]         ♍[/]
+  [#c1a45f]         │[/]
+  [#c1a45f]    ⢀⣀ ⢀⣀ ⢀⣀[/]
+  [#b9b7b3]  ⢠⣿⣿ ⢠⣿⣿ ⢠⣿⣿[/]
+  [#b9b7b3]  ⢠⣿⣿ ⢠⣿⣿ ⢠⣿⣿[/]
+  [#918f8c]  ⢠⣿⣿ ⢠⣿⣿ ⢠⣿⣿[/]
+  [#797775]    ⡀⠉ ⡀⠉ ⡀⠉[/]
+  [#797775]         │[/]
+  [dim #6b6865]     the maiden[/]
